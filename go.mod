@@ -13,6 +13,7 @@ require (
 	github.com/stretchr/testify v1.11.1
 	golang.org/x/crypto v0.44.0
 	golang.org/x/image v0.18.0
+	golang.org/x/net v0.47.0
 	golang.org/x/oauth2 v0.32.0
 )
 

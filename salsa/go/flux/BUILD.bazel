@@ -1,0 +1,15 @@
+load("@io_bazel_rules_go//go:def.bzl", "go_library", "go_test")
+
+go_library(
+    name = "flux",
+    srcs = ["client.go", "config.go", "models.go", "websocket.go"],
+    importpath = "github.com/juanique/monorepo/salsa/go/flux",
+    visibility = ["//visibility:public"],
+    deps = ["@org_golang_x_net//websocket"],
+)
+
+go_test(
+    name = "flux_test",
+    srcs = ["client_test.go"],
+    embed = [":flux"],
+)
